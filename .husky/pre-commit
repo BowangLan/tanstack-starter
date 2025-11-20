@@ -1,0 +1,22 @@
+# Disabled pre-commit validation
+# Uncomment the lines below to re-enable
+
+# if npm run validate; then
+#     exit 0
+# fi
+#
+# if pnpm validate; then
+#     exit 0
+# fi
+#
+# if bun run validate; then
+#     exit 0
+# fi
+#
+# if deno task validate; then
+#     exit 0
+# fi
+#
+# exit 1
+
+exit 0

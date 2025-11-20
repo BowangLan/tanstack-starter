@@ -1,0 +1,14 @@
+/app.config.timestamp*
+/node_modules
+/.tanstack
+/.vercel
+/.output
+/.github
+/.vscode
+/.nitro
+/.husky
+/.cache
+/build
+/*.md
+/dist
+/tmp
